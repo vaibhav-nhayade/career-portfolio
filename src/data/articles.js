@@ -3,7 +3,7 @@
  *
  * Shape of one entry:
  * {
- *   id: 'unique-id',
+ *   
  *   title: 'Article title',
  *   platform: 'Medium / Dev.to / Personal blog',
  *   date: 'Mon YYYY',

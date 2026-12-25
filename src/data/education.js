@@ -6,7 +6,7 @@
  */
 export const education = [
   {
-    id: 'rcpit-btech',
+    
     degree: 'B.Tech in Artificial Intelligence and Data Science – Autonomous Institute',
     institution: 'R. C. Patel Institute of Technology, Shirpur',
     location: 'Shirpur, Maharashtra',
